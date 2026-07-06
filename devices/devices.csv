@@ -1,0 +1,2 @@
+name,host,username,device_type,port
+lab-router,192.0.2.10,netops,cisco_ios,22
