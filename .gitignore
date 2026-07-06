@@ -15,6 +15,9 @@ venv/
 # Logs
 *.log
 
+# Saved device configs (may contain sensitive data)
+devices/backups/
+
 # OS Files
 .DS_Store
 Thumbs.db
